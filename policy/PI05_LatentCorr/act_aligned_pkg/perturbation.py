@@ -9,7 +9,7 @@ try:
 except ImportError:
     from act_aligned_pkg.phase_utils import infer_phase_key_from_gt_window as shared_infer_phase_key_from_gt_window
     from act_aligned_pkg.utils_common import resample_trajectory
-    from policy.ACT_LatentCorr.failure_utils import get_failure_param_bins
+    from policy.PI05_LatentCorr.failure_utils import get_failure_param_bins
 
 def _infer_phase_key_from_gt_window(left_grip_traj, right_grip_traj, window_len):
     return shared_infer_phase_key_from_gt_window(left_grip_traj, right_grip_traj, window_len)

@@ -23,7 +23,7 @@ try:
         perturb_action_chunk_online,
     )
 except ImportError:
-    from policy.ACT_LatentCorr.failure_utils import (
+    from policy.PI05_LatentCorr.failure_utils import (
         active_arm_pattern_id_to_key,
         error_mode_id_to_key,
         phase_id_to_key,

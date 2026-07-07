@@ -51,7 +51,7 @@ def _init_act_correction_modules(
 ) -> dict[str, Any]:
     import sapien
     from omegaconf import OmegaConf
-    from policy.ACT.util.fk_sapien import SapienFK
+    from policy.PI05_LatentCorr.act_aligned_pkg.fk_sapien import SapienFK
 
     # EVAC has its own `utils` package; keep it ahead of ACT's `utils.py`.
     _evac_pkg_root = os.path.join(_ACT_EVAC_ROOT, "evac")
@@ -110,7 +110,7 @@ def _init_act_correction_modules_without_loading_evac(
     curobo_right_yml: str,
 ) -> dict[str, Any]:
     import sapien
-    from policy.ACT.util.fk_sapien import SapienFK
+    from policy.PI05_LatentCorr.act_aligned_pkg.fk_sapien import SapienFK
 
     _env_robot_dir = os.path.join(_ROBOTWIN_ROOT, "envs", "robot")
     _curobo_src_dir = os.path.join(_ROBOTWIN_ROOT, "envs", "curobo", "src")

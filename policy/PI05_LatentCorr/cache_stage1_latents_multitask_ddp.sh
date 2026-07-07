@@ -12,7 +12,7 @@ ASSETS_BASE_DIR=${ASSETS_BASE_DIR:-${SCRIPT_DIR}/outputs/assets}
 ROBOTWIN_DATA_ROOT=${ROBOTWIN_DATA_ROOT:-/data/zhenyangfan/RoboTwin/data}
 EVAC_CKPT=${EVAC_CKPT:-/data/public/6698085105_juffyang/hf_export_latentcorr_20260529/evac/evac_robotwin_new_mixed50p12_plus_pi05_rollout_epoch333_step10000.ckpt}
 EVAC_CONFIG=${EVAC_CONFIG:-/data/public/6698085105_juffyang/hf_export_latentcorr_20260529/evac/train_config_robotwin_new_mixed50p12_plus_pi05_rollout.yaml}
-PYTORCH_WEIGHT_PATH=${PYTORCH_WEIGHT_PATH:-/data/public/6698085105_juffyang/hf_export_latentcorr_20260529/pi05/expanded/openloop_headonly_bg4_step24000_model.safetensors}
+PYTORCH_WEIGHT_PATH=${PYTORCH_WEIGHT_PATH:-/data/weights/incoming_pi05_weights_20260630/20000/model.safetensors}
 PI05_LATENTCORR_OUTPUT_ROOT=${PI05_LATENTCORR_OUTPUT_ROOT:-/data/users/${USER}/pi05_latentcorr}
 CACHE_DIR=${CACHE_DIR:-${PI05_LATENTCORR_OUTPUT_ROOT}/stage1_latent_cache/$(date +%Y%m%d_%H%M%S)}
 CACHE_DTYPE=${CACHE_DTYPE:-float32}
@@ -43,7 +43,7 @@ RAW_DATA_DIRS=${RAW_DATA_DIRS:-}
 FAILURE_TABLE_ROOT=${FAILURE_TABLE_ROOT:-}
 FAILURE_TABLE_PATHS=${FAILURE_TABLE_PATHS:-}
 
-ROBOTWIN_ASSET_ROOT=${ROBOTWIN_ASSET_ROOT:-/data/users/yujie/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full}
+ROBOTWIN_ASSET_ROOT=${ROBOTWIN_ASSET_ROOT:-/data/users/${USER}/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full}
 URDF_PATH=${URDF_PATH:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf}
 CUROBO_LEFT_YML=${CUROBO_LEFT_YML:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_left.yml}
 CUROBO_RIGHT_YML=${CUROBO_RIGHT_YML:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_right.yml}

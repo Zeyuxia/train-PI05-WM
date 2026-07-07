@@ -393,7 +393,7 @@ def main() -> None:
     from openpi.models.tokenizer import PaligemmaTokenizer
     from openpi.models_pytorch.pi0_pytorch import PI0Pytorch
     from openpi.training import config as openpi_config
-    from policy.ACT_LatentCorr.evac_interface import EvacLatentTeacher
+    from policy.PI05_LatentCorr.evac_interface import EvacLatentTeacher
 
     train_cfg = openpi_config.get_config(args.train_config_name)
     pytorch_weight_path, init_meta = resolve_base_pi0_weight_path(args)

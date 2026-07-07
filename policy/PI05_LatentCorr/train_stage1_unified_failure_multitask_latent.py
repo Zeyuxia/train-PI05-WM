@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import getpass
 import json
 import os
 import time
@@ -41,6 +42,11 @@ from .train_stage1 import (
 )
 from .train_stage2_latent import PI0CorrectionPolicyAdapter, PI0NormAdapter
 from .utils_latent import load_episode_prompt, load_raw_episode
+
+DEFAULT_ROBOTWIN_ASSET_ROOT = (
+    f"/data/users/{getpass.getuser()}/wm-latentcorr-vla-recovery/"
+    "RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full"
+)
 
 
 def build_argparser() -> argparse.ArgumentParser:
@@ -106,11 +112,11 @@ def build_argparser() -> argparse.ArgumentParser:
     parser.add_argument("--urdf-path", required=True)
     parser.add_argument(
         "--curobo-left-yml",
-        default="/data/users/yujie/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full/embodiments/aloha-agilex/curobo_left.yml",
+        default=f"{DEFAULT_ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_left.yml",
     )
     parser.add_argument(
         "--curobo-right-yml",
-        default="/data/users/yujie/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full/embodiments/aloha-agilex/curobo_right.yml",
+        default=f"{DEFAULT_ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_right.yml",
     )
     parser.add_argument("--max-rollout-steps", type=int, default=1)
     parser.add_argument("--planner-target-mode", default="backward", choices=["forward", "backward"])

@@ -8,7 +8,7 @@ from typing import Any, Sequence
 import numpy as np
 import torch
 
-from policy.ACT.util.fk_sapien import SapienFK
+from policy.PI05_LatentCorr.act_aligned_pkg.fk_sapien import SapienFK
 
 from .common import (
     DEFAULT_ASSETS_BASE_DIR,

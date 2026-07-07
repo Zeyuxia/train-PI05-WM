@@ -41,7 +41,7 @@ PROCESSED_DIRS=${PROCESSED_DIRS:-}
 REPO_IDS=${REPO_IDS:-}
 RAW_DATA_DIRS=${RAW_DATA_DIRS:-}
 
-ROBOTWIN_ASSET_ROOT=${ROBOTWIN_ASSET_ROOT:-/data/users/yujie/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full}
+ROBOTWIN_ASSET_ROOT=${ROBOTWIN_ASSET_ROOT:-/data/users/${USER}/wm-latentcorr-vla-recovery/RoboTwin/recovery_export_full_20260529/assets/robotwin_assets_full}
 URDF_PATH=${URDF_PATH:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/urdf/arx5_description_isaac.urdf}
 CUROBO_LEFT_YML=${CUROBO_LEFT_YML:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_left.yml}
 CUROBO_RIGHT_YML=${CUROBO_RIGHT_YML:-${ROBOTWIN_ASSET_ROOT}/embodiments/aloha-agilex/curobo_right.yml}
