@@ -1,0 +1,133 @@
+# Python cache
+__pycache__/
+
+# System files
+**/.DS_Store
+
+# Model/data artifacts
+models/
+data/*
+!data/process_stuck.py
+data_self_collect/
+data_eval/
+result/
+eval_result/
+eval_result
+eval_video/
+task_config/
+policy/weights/
+policy/ACT/evac*
+policy/ACT_LatentCorr
+!policy/ACT_LatentCorr/
+policy/ACT_LatentCorr/*
+!policy/ACT_LatentCorr/config_latent.py
+!policy/ACT_LatentCorr/latent_modules.py
+!policy/ACT_LatentCorr/latent_policy.py
+!policy/ACT_LatentCorr/act_aligned_correction.py
+!policy/ACT_LatentCorr/correction_planner.py
+!policy/ACT_LatentCorr/stage2_failure_dataset.py
+!policy/ACT_LatentCorr/merge_failure_tables.py
+!policy/ACT_LatentCorr/train_stage2_latent.py
+!policy/ACT_LatentCorr/train_stage2.sh
+!policy/ACT_LatentCorr/train_stage2_ddp.sh
+!policy/ACT_LatentCorr/run_stage2_failure_workflow.sh
+!policy/ACT_LatentCorr/launch_stage2_failure_workflow_4gpu.sh
+policy/PI0_LatentCorr
+policy/TinyVLA/model_param
+policy/TinyVLA/data
+policy/TinyVLA/unet_diffusion_policy_results
+policy/TinyVLA/src/nvidia-curobo/
+act-*
+wandb
+# PI0.5 LatentCorr code should be tracked. Keep generated artifacts out of git.
+policy/PI05_LatentCorr/.venv/
+policy/PI05_LatentCorr/outputs/
+policy/PI05_LatentCorr/wandb/
+policy/PI05_LatentCorr/**/*.pt
+policy/PI05_LatentCorr/**/*.pth
+policy/PI05_LatentCorr/**/*.ckpt
+policy/PI05_LatentCorr/**/*.safetensors
+policy/PI05_LatentCorr/**/*.hdf5
+policy/PI05_LatentCorr/**/*.mp4
+policy/PI05_LatentCorr/run_*_202*.sh
+policy/PI05_LatentCorr/watch_*_202*.sh
+policy/PI05_LatentCorr/queue_*_202*.sh
+
+# Environment-specific generated content
+envs/curobo/
+policy/TinyVLA/src/nvidia-curobo/
+
+# Code generation assets
+assets/*
+!assets/_download.py
+!assets/files/
+!assets/files/**
+
+# Checkpoints
+**/checkpoints/
+
+# Editor settings
+.vscode/
+
+# Root-level local config and outputs
+/config.json
+
+# Misc files
+*.zip
+viewer_show.*
+
+# downloaded files
+downloads/
+.codex
+debug_color_check/
+
+# Local logs, queues, downloads, and generated vendor/runtime folders
+logs/
+jobs/
+hf_downloads/
+aloha_maniskill_sim
+policy/SmolVLA/aloha_maniskill_sim
+policy/SmolVLA/assets/
+policy/SmolVLA/assets
+policy/SmolVLA/data/
+policy/SmolVLA/data
+policy/SmolVLA/outputs/
+policy/SmolVLA/outputs
+policy/SmolVLA/.hf_home/
+policy/SmolVLA/**/*.safetensors
+policy/SmolVLA/**/*.pt
+policy/SmolVLA/**/*.hdf5
+policy/SmolVLA/**/*.mp4
+
+# Generated analysis artifacts. Keep scripts/docs trackable.
+analysis/**/*.png
+analysis/**/*.jpg
+analysis/**/*.jpeg
+analysis/**/*.npz
+analysis/**/*.pt
+analysis/**/*.pth
+analysis/**/*.csv
+analysis/**/*.json
+!analysis/eval/**/*.py
+!analysis/eval/**/*.md
+
+# Root-level one-off experiment launchers from old runs.
+run_eval_*.sh
+run_stage1_*.sh
+run_train_smolvla_*.sh
+run_prepare_smolvla_*.sh
+run_watch_*.sh
+run_pi05_*_202*.sh
+watch_*_202*.sh
+
+# Local helper dumps and non-core recovery/debug tools.
+tools/
+*.docx
+policy/pi05_compat.py
+analysis/smolvla_experiment_log_*.md
+analysis/counterfactual_token_swap/**/analysis_report.md
+policy/SmolVLA/cache_stage1_data.sh
+policy/SmolVLA/latentcorr/cache_stage1_data.py
+policy/SmolVLA/launch_*.sh
+policy/SmolVLA/launch_*_202*.sh
+policy/SmolVLA/resume_*_202*.sh
