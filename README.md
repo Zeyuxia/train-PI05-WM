@@ -7,6 +7,7 @@ This repository keeps source code and small configs only. Large artifacts such a
 Start here:
 
 - Migration / bootstrap guide: `docs/PI05_ROBOTWIN_MIGRATION.md`
+- Environment reproduction guide: `docs/PI05_ENVIRONMENT_REPRODUCTION.md`
 - Main PI0.5 LatentCorr code: `policy/PI05_LatentCorr`
 - Local OpenPI fork: `policy/pi05`
 - WM/EVAC source: `external/EVAC_new`
